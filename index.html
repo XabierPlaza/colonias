@@ -3,8 +3,9 @@
   <head>
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
     <meta charset="UTF-8" />
-    <!-- maximum-scale=1: sin zoom automático al escribir ni ampliaciones accidentales; el zoom de la foto lo hace la app -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <!-- sin maximum-scale: quien lo necesite puede ampliar con dos dedos (accesibilidad). El doble toque no amplía
+         (touch-action en estilos.css), los campos no hacen zoom al escribir (letra ≥ 16 px) y la foto tiene su propio zoom -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <!-- color de la barra de la hora (iPhone y Android) = color de la cabecera; el iPhone lo lee al abrir la app,
          por eso va aquí para claro y oscuro (src/datos/preferencias.ts lo ajusta si se fija un tema) -->
     <meta name="theme-color" content="#dde4f4" media="(prefers-color-scheme: light)" data-auto="#dde4f4" />
@@ -19,10 +20,10 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Colonias" />
     <title>Contador de colonias</title>
-    <script type="module" crossorigin src="./assets/index-DIMn3lIr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CjI7IMOv.css">
+    <script type="module" crossorigin src="./assets/index-BUkOugfk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BVhILIpv.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
