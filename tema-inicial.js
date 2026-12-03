@@ -12,7 +12,7 @@
   if (oscuro) html.classList.add("ion-palette-dark");
   html.style.colorScheme = oscuro ? "dark" : "only light";
   if (tema !== "automatico") {
-    var color = oscuro ? "#2b3249" : "#dde4f4";
+    var color = oscuro ? "#0f1622" : "#ffffff";
     var metas = document.querySelectorAll('meta[name="theme-color"]');
     for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", color);
   }
